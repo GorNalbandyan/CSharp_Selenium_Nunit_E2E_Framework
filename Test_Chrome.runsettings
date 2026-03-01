@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RunSettings>
+  <TestRunParameters>
+    <Parameter name="Browser" value="Chrome" />
+	  <Parameter name="LoginUrl" value="https://example.com/login" />
+	  <Parameter name="Username" value="admin" />
+	  <Parameter name="Password" value="1234" />
+  </TestRunParameters>
+</RunSettings>
